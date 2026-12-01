@@ -12,6 +12,3 @@ I build small developer tools that make working with AI coding assistants cheape
 | [context-diet](https://github.com/mohammed-saray/context-diet) | Find the bloat in CLAUDE.md, AGENTS.md and GEMINI.md. |
 | [pic18-pipeline-simulator](https://github.com/mohammed-saray/pic18-pipeline-simulator) | Learn PIC18 instruction pipelining interactively. |
 
-### بالعربي
-مطوّر من العراق، أبني أدوات صغيرة تساعد المطورين على استخدام الذكاء الاصطناعي بكفاءة وأمان، ومشاريع تعليمية هندسية.
-
